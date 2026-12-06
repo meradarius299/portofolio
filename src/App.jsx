@@ -30,7 +30,7 @@ export function App() {
   return (
     <>
       <canvas className="night-sky" aria-hidden="true" ref={canvas} />
-      <a className="skip" href="#continut">Sari la conținut</a>
+      <a className="skip" href="#continut">Skip to content</a>
       <Header />
       <main id="continut">
         <Hero />
@@ -45,9 +45,9 @@ export function App() {
         <p>Mera Darius</p>
         <div className="footer-actions flex flex-wrap items-center justify-end">
           <button className="motion-control" type="button" aria-pressed={paused} hidden={!canPause} onClick={() => setPaused((value) => !value)}>
-            Pauză animații
+            Pause animations
           </button>
-          <a className="text-link" href="#sus">Înapoi sus</a>
+          <a className="text-link" href="#sus">Back to top</a>
         </div>
       </footer>
     </>

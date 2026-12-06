@@ -6,7 +6,7 @@ export const projects = [
     "title": "HiddenGem",
     "language": "java",
     "label": "Java",
-    "description": "Aplicație pentru explorarea locurilor mai puțin cunoscute pe un glob 3D interactiv.",
+    "description": "Explore lesser-known places on an interactive 3D globe.",
     "tags": [
       "Spring Boot",
       "Google Maps 3D"
@@ -17,7 +17,7 @@ export const projects = [
     "title": "Property Management",
     "language": "java",
     "label": "Java",
-    "description": "Aplicație pentru administrarea proprietăților, cu frontend React și API Spring Boot.",
+    "description": "A property management app with a React frontend and a Spring Boot API.",
     "tags": [
       "React",
       "Spring Boot",
@@ -29,7 +29,7 @@ export const projects = [
     "title": "Orders Manager System",
     "language": "java",
     "label": "Java",
-    "description": "Aplicație de gestionare a comenzilor, cu date stocate în PostgreSQL.",
+    "description": "An order management app backed by PostgreSQL.",
     "tags": [
       "PostgreSQL",
       "Maven"
@@ -40,10 +40,10 @@ export const projects = [
     "title": "Retail Queue Manager",
     "language": "java",
     "label": "Java",
-    "description": "Simulator de cozi pentru magazine, cu jurnal de evenimente pentru simulări.",
+    "description": "A retail queue simulator that logs events during each run.",
     "tags": [
       "Maven",
-      "Simulare"
+      "Simulation"
     ]
   },
   {
@@ -51,7 +51,7 @@ export const projects = [
     "title": "Task Management System",
     "language": "java",
     "label": "Java",
-    "description": "Aplicație Java pentru gestionarea sarcinilor, cu teste scrise în JUnit.",
+    "description": "A Java task management app with JUnit tests.",
     "tags": [
       "JUnit",
       "Maven"
@@ -62,10 +62,10 @@ export const projects = [
     "title": "Calorie Tracker BD",
     "language": "sql",
     "label": "T-SQL",
-    "description": "Bază de date pentru un jurnal alimentar, cu categorii de alimente și tipuri de mese.",
+    "description": "A food diary database with food categories and meal types.",
     "tags": [
       "SQL Server",
-      "Baze de date"
+      "Databases"
     ]
   },
   {
@@ -73,7 +73,7 @@ export const projects = [
     "title": "Atestat",
     "language": "javascript",
     "label": "JavaScript",
-    "description": "Site imobiliar realizat în React, cu pagini pentru vânzări și închirieri.",
+    "description": "A React real estate website with pages for sales and rentals.",
     "tags": [
       "React",
       "React Router"

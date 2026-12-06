@@ -2,7 +2,7 @@
 
 A personal portfolio showcasing my GitHub projects, built with React, Vite, and Tailwind CSS.
 
-[View the live portfolio](https://darius-meradarius299-portfolio.mera-darius-1361.chatgpt.site/)
+[View the live portfolio](https://meradarius-portfolio.vercel.app/)
 
 ## Run locally
 

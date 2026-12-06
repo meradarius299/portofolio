@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { profileUrl, projects } from './projects.js';
 
 const filters = [
-  ['all', 'Toate'],
+  ['all', 'All'],
   ['java', 'Java'],
   ['javascript', 'JavaScript'],
   ['sql', 'SQL'],
@@ -33,10 +33,10 @@ export function ProjectArchive({ interactive }) {
     <section className="projects" id="arhiva" aria-labelledby="projects-title">
       <div className="section-head flex justify-between" data-reveal>
         <div>
-          <h2 id="projects-title">Toate proiectele</h2>
-          <p>Șapte proiecte publice, cu filtre după limbaj.</p>
+          <h2 id="projects-title">All projects</h2>
+          <p>Seven public projects you can filter by programming language.</p>
         </div>
-        <div className="filters flex flex-wrap" role="group" aria-label="Filtrează după limbaj" hidden={!interactive}>
+        <div className="filters flex flex-wrap" role="group" aria-label="Filter by programming language" hidden={!interactive}>
           {filters.map(([id, label]) => (
             <button type="button" key={id} aria-pressed={selected === id} onClick={() => {
               setSelected(id);
@@ -48,7 +48,7 @@ export function ProjectArchive({ interactive }) {
         </div>
       </div>
       <p className="sr-only" role="status">
-        {announce && (count === 1 ? 'Un proiect afișat.' : `${count} proiecte afișate.`)}
+        {announce && (count === 1 ? 'One project shown.' : `${count} projects shown.`)}
       </p>
       <div className="project-grid">
         {projects.map((project) => (
