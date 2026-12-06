@@ -1,22 +1,22 @@
-# Portofoliu · Mera Darius
+# Mera Darius · Portfolio
 
-Portofoliu personal cu proiecte GitHub, construit cu React, Vite și Tailwind CSS.
+A personal portfolio showcasing my GitHub projects, built with React, Vite, and Tailwind CSS.
 
-[Vezi portofoliul publicat](https://darius-meradarius299-portfolio.mera-darius-1361.chatgpt.site/)
+[View the live portfolio](https://darius-meradarius299-portfolio.mera-darius-1361.chatgpt.site/)
 
-## Rulare locală
+## Run locally
 
-Cu Node.js 24 instalat, rulează:
+With Node.js 24 installed, run the following commands.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-## Build
+## Production build
 
 ```sh
 npm run build
 ```
 
-Buildul generează în `dist/` HTML-ul prerandat și fișierele statice necesare publicării.
+The build writes pre-rendered HTML and static assets to `dist/`, ready to deploy.
